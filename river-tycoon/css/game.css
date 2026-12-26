@@ -96,3 +96,6 @@ img.sm{width:20px;height:20px;vertical-align:-4px}img.md{width:44px;height:44px;
 @media (max-width:740px){.snb{margin:4px 0}.snb .mut{font-size:10.5px}.snb img{height:44px}}
 .setg{grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.setg .card{height:96px;padding:5px}.setg .card img{height:52px;width:100%;object-fit:contain}.setg .nm{font-size:13px}.bw small{display:block;font:700 12px/1.2 var(--f);opacity:.8}
 @media (max-height:420px){.setg{gap:6px;margin-top:5px}.setg .card{height:72px;padding:3px}.setg .card img{height:42px}.setg .nm{font-size:12px}}
+.tagp.gt{border:2px solid #ffd98a;background:#4a2d17;padding:8px 12px;min-height:48px;box-shadow:0 3px 0 #2d1a0c}.tagp.gt .row{justify-content:center;gap:4px;margin-top:3px}.tagp.gt:active{transform:translateY(2px)}
+.hnd .tick{width:22px;height:22px;border-radius:7px;border:2px solid var(--ln);display:inline-flex;align-items:center;justify-content:center;background:#fff}.hnd .tick svg{width:16px;height:16px}.hnd.on .tick{background:var(--ok);border-color:var(--ok);color:#fff}.card.sec{background:var(--sel)}
+.li.hr{gap:8px;padding-left:8px;padding-right:8px}.li.hr>img{width:36px;height:44px;object-fit:contain}.li.hr h3,.li.hr .mut{white-space:nowrap}.li.hr .btn{padding:0 12px;font-size:15px}
